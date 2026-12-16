@@ -1,0 +1,41 @@
+{
+  "name": "@bswy-shuchi/dsh-attention-notify",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Pops one Windows notification per pending confirmation card — one toast per card, never collapsed into one — and clicking it jumps back to the session that asked.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bswy-shuchi/dsh-attention-notify.git"
+  },
+  "homepage": "https://github.com/bswy-shuchi/dsh-attention-notify#readme",
+  "bugs": {
+    "url": "https://github.com/bswy-shuchi/dsh-attention-notify/issues"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "client.js",
+    "cordis.patch.yml",
+    "DESIGN.md",
+    "index.js",
+    "package.json",
+    "popup.ps1"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin"
+  ]
+}
